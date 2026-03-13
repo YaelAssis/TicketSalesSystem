@@ -1,0 +1,38 @@
+﻿<Page x:Class="WpfApp1.EventProducerPage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+      xmlns:local="clr-namespace:WpfApp1"
+      mc:Ignorable="d" 
+      d:DesignHeight="450" d:DesignWidth="800"
+      Title="EventProducerPage">
+
+    <Grid Background="#FFDDDDDD">
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="*"></ColumnDefinition>
+            <ColumnDefinition Width="6*"></ColumnDefinition>
+            <ColumnDefinition Width="*"></ColumnDefinition>
+
+        </Grid.ColumnDefinitions>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="*"></RowDefinition>
+            <RowDefinition Height="7*"></RowDefinition>
+
+        </Grid.RowDefinitions>
+
+        <Menu Grid.Column="2" Grid.RowSpan="2" Background="#FFDDDDDD" >
+            <MenuItem Name="menu1"  Header="רשימת קונים" Width="90" Height="50" Margin="5" HorizontalAlignment="Center" Background="#FFEA0975" ></MenuItem>
+            <MenuItem Name="menu2" Header="לוח אירועים" Width="90"  Height="50" Margin="5" HorizontalAlignment="Center" Background="#FFEA0975" ></MenuItem>
+            <MenuItem Name="menu3" Header="מראה אולם" Width="90"  Height="50" Margin="5" HorizontalAlignment="Center" Background="#FFEA0975" ></MenuItem>
+
+        </Menu>
+        <Image  Width="100" Height="50"  Source="/__צילום מסך (802).png" Stretch="Fill" Grid.Column="0"  />
+        <StackPanel Orientation="Horizontal" Grid.Column="1" Margin="0,56,0,294" Grid.RowSpan="2" Width="600" Height="100">
+            <TextBlock Height="40" Width="300" FontSize="30" Text="{Binding EventProducer.People.FirstName}"></TextBlock>
+            <TextBlock Height="40" Width="300" FontSize="30" Text="ברוכים הבאים ל"></TextBlock>
+        </StackPanel>
+        <!--<Frame Name="frm2" Grid.Column="1" Source="OpenWebsite.xaml"  ></Frame>-->
+
+    </Grid>
+</Page>

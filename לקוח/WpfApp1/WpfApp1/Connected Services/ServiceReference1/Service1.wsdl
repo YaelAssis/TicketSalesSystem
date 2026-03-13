@@ -1,0 +1,590 @@
+<?xml version="1.0" encoding="utf-8"?>
+<wsdl:definitions xmlns:wsam="http://www.w3.org/2007/05/addressing/metadata" xmlns:wsx="http://schemas.xmlsoap.org/ws/2004/09/mex" xmlns:wsap="http://schemas.xmlsoap.org/ws/2004/08/addressing/policy" xmlns:msc="http://schemas.microsoft.com/ws/2005/12/wsdl/contract" xmlns:wsp="http://schemas.xmlsoap.org/ws/2004/09/policy" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:wsu="http://docs.oasis-open.org/wss/2004/01/oasis-200401-wss-wssecurity-utility-1.0.xsd" xmlns:soap12="http://schemas.xmlsoap.org/wsdl/soap12/" xmlns:soapenc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:tns="http://tempuri.org/" xmlns:wsa10="http://www.w3.org/2005/08/addressing" xmlns:wsaw="http://www.w3.org/2006/05/addressing/wsdl" xmlns:wsa="http://schemas.xmlsoap.org/ws/2004/08/addressing" name="Service1" targetNamespace="http://tempuri.org/" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">
+  <wsdl:types>
+    <xsd:schema targetNamespace="http://tempuri.org/Imports">
+      <xsd:import schemaLocation="http://localhost:8733/Design_Time_Addresses/WcfServiceLibrary1/Service1/?xsd=xsd0" namespace="http://tempuri.org/" />
+      <xsd:import schemaLocation="http://localhost:8733/Design_Time_Addresses/WcfServiceLibrary1/Service1/?xsd=xsd1" namespace="http://schemas.microsoft.com/2003/10/Serialization/" />
+      <xsd:import schemaLocation="http://localhost:8733/Design_Time_Addresses/WcfServiceLibrary1/Service1/?xsd=xsd2" namespace="http://schemas.datacontract.org/2004/07/Model" />
+    </xsd:schema>
+  </wsdl:types>
+  <wsdl:message name="IService1_SelectLast_InputMessage">
+    <wsdl:part name="parameters" element="tns:SelectLast" />
+  </wsdl:message>
+  <wsdl:message name="IService1_SelectLast_OutputMessage">
+    <wsdl:part name="parameters" element="tns:SelectLastResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService1_GetImage_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetImage" />
+  </wsdl:message>
+  <wsdl:message name="IService1_GetImage_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetImageResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService1_GetCurrectPath_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetCurrectPath" />
+  </wsdl:message>
+  <wsdl:message name="IService1_GetCurrectPath_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetCurrectPathResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService1_SelectAllEvent_InputMessage">
+    <wsdl:part name="parameters" element="tns:SelectAllEvent" />
+  </wsdl:message>
+  <wsdl:message name="IService1_SelectAllEvent_OutputMessage">
+    <wsdl:part name="parameters" element="tns:SelectAllEventResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService1_InsertEvent_InputMessage">
+    <wsdl:part name="parameters" element="tns:InsertEvent" />
+  </wsdl:message>
+  <wsdl:message name="IService1_InsertEvent_OutputMessage">
+    <wsdl:part name="parameters" element="tns:InsertEventResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService1_UpdateEvent_InputMessage">
+    <wsdl:part name="parameters" element="tns:UpdateEvent" />
+  </wsdl:message>
+  <wsdl:message name="IService1_UpdateEvent_OutputMessage">
+    <wsdl:part name="parameters" element="tns:UpdateEventResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService1_DeleteEvent_InputMessage">
+    <wsdl:part name="parameters" element="tns:DeleteEvent" />
+  </wsdl:message>
+  <wsdl:message name="IService1_DeleteEvent_OutputMessage">
+    <wsdl:part name="parameters" element="tns:DeleteEventResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService1_SelectAllEventProducer_InputMessage">
+    <wsdl:part name="parameters" element="tns:SelectAllEventProducer" />
+  </wsdl:message>
+  <wsdl:message name="IService1_SelectAllEventProducer_OutputMessage">
+    <wsdl:part name="parameters" element="tns:SelectAllEventProducerResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService1_SelectAllRows_InputMessage">
+    <wsdl:part name="parameters" element="tns:SelectAllRows" />
+  </wsdl:message>
+  <wsdl:message name="IService1_SelectAllRows_OutputMessage">
+    <wsdl:part name="parameters" element="tns:SelectAllRowsResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService1_InsertEventProducer_InputMessage">
+    <wsdl:part name="parameters" element="tns:InsertEventProducer" />
+  </wsdl:message>
+  <wsdl:message name="IService1_InsertEventProducer_OutputMessage">
+    <wsdl:part name="parameters" element="tns:InsertEventProducerResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService1_UpdateEventProducer_InputMessage">
+    <wsdl:part name="parameters" element="tns:UpdateEventProducer" />
+  </wsdl:message>
+  <wsdl:message name="IService1_UpdateEventProducer_OutputMessage">
+    <wsdl:part name="parameters" element="tns:UpdateEventProducerResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService1_DeleteEventProducer_InputMessage">
+    <wsdl:part name="parameters" element="tns:DeleteEventProducer" />
+  </wsdl:message>
+  <wsdl:message name="IService1_DeleteEventProducer_OutputMessage">
+    <wsdl:part name="parameters" element="tns:DeleteEventProducerResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService1_SelectAllOorder_InputMessage">
+    <wsdl:part name="parameters" element="tns:SelectAllOorder" />
+  </wsdl:message>
+  <wsdl:message name="IService1_SelectAllOorder_OutputMessage">
+    <wsdl:part name="parameters" element="tns:SelectAllOorderResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService1_InsertOorder_InputMessage">
+    <wsdl:part name="parameters" element="tns:InsertOorder" />
+  </wsdl:message>
+  <wsdl:message name="IService1_InsertOorder_OutputMessage">
+    <wsdl:part name="parameters" element="tns:InsertOorderResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService1_UpdateOorder_InputMessage">
+    <wsdl:part name="parameters" element="tns:UpdateOorder" />
+  </wsdl:message>
+  <wsdl:message name="IService1_UpdateOorder_OutputMessage">
+    <wsdl:part name="parameters" element="tns:UpdateOorderResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService1_DeleteOorder_InputMessage">
+    <wsdl:part name="parameters" element="tns:DeleteOorder" />
+  </wsdl:message>
+  <wsdl:message name="IService1_DeleteOorder_OutputMessage">
+    <wsdl:part name="parameters" element="tns:DeleteOorderResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService1_InsertPeople_InputMessage">
+    <wsdl:part name="parameters" element="tns:InsertPeople" />
+  </wsdl:message>
+  <wsdl:message name="IService1_InsertPeople_OutputMessage">
+    <wsdl:part name="parameters" element="tns:InsertPeopleResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService1_UpdatePeople_InputMessage">
+    <wsdl:part name="parameters" element="tns:UpdatePeople" />
+  </wsdl:message>
+  <wsdl:message name="IService1_UpdatePeople_OutputMessage">
+    <wsdl:part name="parameters" element="tns:UpdatePeopleResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService1_DeletePeople_InputMessage">
+    <wsdl:part name="parameters" element="tns:DeletePeople" />
+  </wsdl:message>
+  <wsdl:message name="IService1_DeletePeople_OutputMessage">
+    <wsdl:part name="parameters" element="tns:DeletePeopleResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService1_SelectAllSiteManager_InputMessage">
+    <wsdl:part name="parameters" element="tns:SelectAllSiteManager" />
+  </wsdl:message>
+  <wsdl:message name="IService1_SelectAllSiteManager_OutputMessage">
+    <wsdl:part name="parameters" element="tns:SelectAllSiteManagerResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService1_InsertSiteManager_InputMessage">
+    <wsdl:part name="parameters" element="tns:InsertSiteManager" />
+  </wsdl:message>
+  <wsdl:message name="IService1_InsertSiteManager_OutputMessage">
+    <wsdl:part name="parameters" element="tns:InsertSiteManagerResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService1_UpdateSiteManager_InputMessage">
+    <wsdl:part name="parameters" element="tns:UpdateSiteManager" />
+  </wsdl:message>
+  <wsdl:message name="IService1_UpdateSiteManager_OutputMessage">
+    <wsdl:part name="parameters" element="tns:UpdateSiteManagerResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService1_DeleteSiteManager_InputMessage">
+    <wsdl:part name="parameters" element="tns:DeleteSiteManager" />
+  </wsdl:message>
+  <wsdl:message name="IService1_DeleteSiteManager_OutputMessage">
+    <wsdl:part name="parameters" element="tns:DeleteSiteManagerResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService1_SelectAllTicket_InputMessage">
+    <wsdl:part name="parameters" element="tns:SelectAllTicket" />
+  </wsdl:message>
+  <wsdl:message name="IService1_SelectAllTicket_OutputMessage">
+    <wsdl:part name="parameters" element="tns:SelectAllTicketResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService1_SelectAllEvents_InputMessage">
+    <wsdl:part name="parameters" element="tns:SelectAllEvents" />
+  </wsdl:message>
+  <wsdl:message name="IService1_SelectAllEvents_OutputMessage">
+    <wsdl:part name="parameters" element="tns:SelectAllEventsResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService1_SelectAllMySales_InputMessage">
+    <wsdl:part name="parameters" element="tns:SelectAllMySales" />
+  </wsdl:message>
+  <wsdl:message name="IService1_SelectAllMySales_OutputMessage">
+    <wsdl:part name="parameters" element="tns:SelectAllMySalesResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService1_InsertTicket_InputMessage">
+    <wsdl:part name="parameters" element="tns:InsertTicket" />
+  </wsdl:message>
+  <wsdl:message name="IService1_InsertTicket_OutputMessage">
+    <wsdl:part name="parameters" element="tns:InsertTicketResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService1_UpdateTicket_InputMessage">
+    <wsdl:part name="parameters" element="tns:UpdateTicket" />
+  </wsdl:message>
+  <wsdl:message name="IService1_UpdateTicket_OutputMessage">
+    <wsdl:part name="parameters" element="tns:UpdateTicketResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService1_SaveImage_InputMessage">
+    <wsdl:part name="parameters" element="tns:SaveImage" />
+  </wsdl:message>
+  <wsdl:message name="IService1_SaveImage_OutputMessage">
+    <wsdl:part name="parameters" element="tns:SaveImageResponse" />
+  </wsdl:message>
+  <wsdl:message name="IService1_DeleteTicket_InputMessage">
+    <wsdl:part name="parameters" element="tns:DeleteTicket" />
+  </wsdl:message>
+  <wsdl:message name="IService1_DeleteTicket_OutputMessage">
+    <wsdl:part name="parameters" element="tns:DeleteTicketResponse" />
+  </wsdl:message>
+  <wsdl:portType name="IService1">
+    <wsdl:operation name="SelectLast">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService1/SelectLast" message="tns:IService1_SelectLast_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService1/SelectLastResponse" message="tns:IService1_SelectLast_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetImage">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService1/GetImage" message="tns:IService1_GetImage_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService1/GetImageResponse" message="tns:IService1_GetImage_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetCurrectPath">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService1/GetCurrectPath" message="tns:IService1_GetCurrectPath_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService1/GetCurrectPathResponse" message="tns:IService1_GetCurrectPath_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="SelectAllEvent">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService1/SelectAllEvent" message="tns:IService1_SelectAllEvent_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService1/SelectAllEventResponse" message="tns:IService1_SelectAllEvent_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="InsertEvent">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService1/InsertEvent" message="tns:IService1_InsertEvent_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService1/InsertEventResponse" message="tns:IService1_InsertEvent_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="UpdateEvent">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService1/UpdateEvent" message="tns:IService1_UpdateEvent_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService1/UpdateEventResponse" message="tns:IService1_UpdateEvent_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="DeleteEvent">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService1/DeleteEvent" message="tns:IService1_DeleteEvent_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService1/DeleteEventResponse" message="tns:IService1_DeleteEvent_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="SelectAllEventProducer">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService1/SelectAllEventProducer" message="tns:IService1_SelectAllEventProducer_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService1/SelectAllEventProducerResponse" message="tns:IService1_SelectAllEventProducer_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="SelectAllRows">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService1/SelectAllRows" message="tns:IService1_SelectAllRows_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService1/SelectAllRowsResponse" message="tns:IService1_SelectAllRows_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="InsertEventProducer">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService1/InsertEventProducer" message="tns:IService1_InsertEventProducer_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService1/InsertEventProducerResponse" message="tns:IService1_InsertEventProducer_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="UpdateEventProducer">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService1/UpdateEventProducer" message="tns:IService1_UpdateEventProducer_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService1/UpdateEventProducerResponse" message="tns:IService1_UpdateEventProducer_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="DeleteEventProducer">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService1/DeleteEventProducer" message="tns:IService1_DeleteEventProducer_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService1/DeleteEventProducerResponse" message="tns:IService1_DeleteEventProducer_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="SelectAllOorder">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService1/SelectAllOorder" message="tns:IService1_SelectAllOorder_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService1/SelectAllOorderResponse" message="tns:IService1_SelectAllOorder_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="InsertOorder">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService1/InsertOorder" message="tns:IService1_InsertOorder_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService1/InsertOorderResponse" message="tns:IService1_InsertOorder_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="UpdateOorder">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService1/UpdateOorder" message="tns:IService1_UpdateOorder_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService1/UpdateOorderResponse" message="tns:IService1_UpdateOorder_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="DeleteOorder">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService1/DeleteOorder" message="tns:IService1_DeleteOorder_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService1/DeleteOorderResponse" message="tns:IService1_DeleteOorder_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="InsertPeople">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService1/InsertPeople" message="tns:IService1_InsertPeople_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService1/InsertPeopleResponse" message="tns:IService1_InsertPeople_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="UpdatePeople">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService1/UpdatePeople" message="tns:IService1_UpdatePeople_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService1/UpdatePeopleResponse" message="tns:IService1_UpdatePeople_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="DeletePeople">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService1/DeletePeople" message="tns:IService1_DeletePeople_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService1/DeletePeopleResponse" message="tns:IService1_DeletePeople_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="SelectAllSiteManager">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService1/SelectAllSiteManager" message="tns:IService1_SelectAllSiteManager_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService1/SelectAllSiteManagerResponse" message="tns:IService1_SelectAllSiteManager_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="InsertSiteManager">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService1/InsertSiteManager" message="tns:IService1_InsertSiteManager_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService1/InsertSiteManagerResponse" message="tns:IService1_InsertSiteManager_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="UpdateSiteManager">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService1/UpdateSiteManager" message="tns:IService1_UpdateSiteManager_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService1/UpdateSiteManagerResponse" message="tns:IService1_UpdateSiteManager_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="DeleteSiteManager">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService1/DeleteSiteManager" message="tns:IService1_DeleteSiteManager_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService1/DeleteSiteManagerResponse" message="tns:IService1_DeleteSiteManager_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="SelectAllTicket">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService1/SelectAllTicket" message="tns:IService1_SelectAllTicket_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService1/SelectAllTicketResponse" message="tns:IService1_SelectAllTicket_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="SelectAllEvents">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService1/SelectAllEvents" message="tns:IService1_SelectAllEvents_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService1/SelectAllEventsResponse" message="tns:IService1_SelectAllEvents_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="SelectAllMySales">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService1/SelectAllMySales" message="tns:IService1_SelectAllMySales_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService1/SelectAllMySalesResponse" message="tns:IService1_SelectAllMySales_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="InsertTicket">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService1/InsertTicket" message="tns:IService1_InsertTicket_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService1/InsertTicketResponse" message="tns:IService1_InsertTicket_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="UpdateTicket">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService1/UpdateTicket" message="tns:IService1_UpdateTicket_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService1/UpdateTicketResponse" message="tns:IService1_UpdateTicket_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="SaveImage">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService1/SaveImage" message="tns:IService1_SaveImage_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService1/SaveImageResponse" message="tns:IService1_SaveImage_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="DeleteTicket">
+      <wsdl:input wsaw:Action="http://tempuri.org/IService1/DeleteTicket" message="tns:IService1_DeleteTicket_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IService1/DeleteTicketResponse" message="tns:IService1_DeleteTicket_OutputMessage" />
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:binding name="BasicHttpBinding_IService1" type="tns:IService1">
+    <soap:binding transport="http://schemas.xmlsoap.org/soap/http" />
+    <wsdl:operation name="SelectLast">
+      <soap:operation soapAction="http://tempuri.org/IService1/SelectLast" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetImage">
+      <soap:operation soapAction="http://tempuri.org/IService1/GetImage" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetCurrectPath">
+      <soap:operation soapAction="http://tempuri.org/IService1/GetCurrectPath" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="SelectAllEvent">
+      <soap:operation soapAction="http://tempuri.org/IService1/SelectAllEvent" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="InsertEvent">
+      <soap:operation soapAction="http://tempuri.org/IService1/InsertEvent" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="UpdateEvent">
+      <soap:operation soapAction="http://tempuri.org/IService1/UpdateEvent" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="DeleteEvent">
+      <soap:operation soapAction="http://tempuri.org/IService1/DeleteEvent" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="SelectAllEventProducer">
+      <soap:operation soapAction="http://tempuri.org/IService1/SelectAllEventProducer" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="SelectAllRows">
+      <soap:operation soapAction="http://tempuri.org/IService1/SelectAllRows" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="InsertEventProducer">
+      <soap:operation soapAction="http://tempuri.org/IService1/InsertEventProducer" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="UpdateEventProducer">
+      <soap:operation soapAction="http://tempuri.org/IService1/UpdateEventProducer" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="DeleteEventProducer">
+      <soap:operation soapAction="http://tempuri.org/IService1/DeleteEventProducer" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="SelectAllOorder">
+      <soap:operation soapAction="http://tempuri.org/IService1/SelectAllOorder" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="InsertOorder">
+      <soap:operation soapAction="http://tempuri.org/IService1/InsertOorder" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="UpdateOorder">
+      <soap:operation soapAction="http://tempuri.org/IService1/UpdateOorder" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="DeleteOorder">
+      <soap:operation soapAction="http://tempuri.org/IService1/DeleteOorder" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="InsertPeople">
+      <soap:operation soapAction="http://tempuri.org/IService1/InsertPeople" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="UpdatePeople">
+      <soap:operation soapAction="http://tempuri.org/IService1/UpdatePeople" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="DeletePeople">
+      <soap:operation soapAction="http://tempuri.org/IService1/DeletePeople" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="SelectAllSiteManager">
+      <soap:operation soapAction="http://tempuri.org/IService1/SelectAllSiteManager" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="InsertSiteManager">
+      <soap:operation soapAction="http://tempuri.org/IService1/InsertSiteManager" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="UpdateSiteManager">
+      <soap:operation soapAction="http://tempuri.org/IService1/UpdateSiteManager" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="DeleteSiteManager">
+      <soap:operation soapAction="http://tempuri.org/IService1/DeleteSiteManager" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="SelectAllTicket">
+      <soap:operation soapAction="http://tempuri.org/IService1/SelectAllTicket" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="SelectAllEvents">
+      <soap:operation soapAction="http://tempuri.org/IService1/SelectAllEvents" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="SelectAllMySales">
+      <soap:operation soapAction="http://tempuri.org/IService1/SelectAllMySales" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="InsertTicket">
+      <soap:operation soapAction="http://tempuri.org/IService1/InsertTicket" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="UpdateTicket">
+      <soap:operation soapAction="http://tempuri.org/IService1/UpdateTicket" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="SaveImage">
+      <soap:operation soapAction="http://tempuri.org/IService1/SaveImage" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="DeleteTicket">
+      <soap:operation soapAction="http://tempuri.org/IService1/DeleteTicket" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:service name="Service1">
+    <wsdl:port name="BasicHttpBinding_IService1" binding="tns:BasicHttpBinding_IService1">
+      <soap:address location="http://localhost:8733/Design_Time_Addresses/WcfServiceLibrary1/Service1/" />
+    </wsdl:port>
+  </wsdl:service>
+</wsdl:definitions>

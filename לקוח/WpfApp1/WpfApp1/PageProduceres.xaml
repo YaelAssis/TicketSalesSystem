@@ -1,0 +1,57 @@
+﻿<Page x:Class="WpfApp1.PageProduceres"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+      xmlns:local="clr-namespace:WpfApp1"
+      mc:Ignorable="d" 
+      d:DesignHeight="450" d:DesignWidth="800"
+      Title="PageProduceres">
+
+    <Grid Background="#FFDDDDDD">
+
+        <Grid>
+            <Grid.RowDefinitions>
+                <RowDefinition Height="*"></RowDefinition>
+                <RowDefinition Height="*"></RowDefinition>
+                <RowDefinition Height="3*"></RowDefinition>
+            </Grid.RowDefinitions>
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="3*"></ColumnDefinition>
+                <ColumnDefinition Width="9*"></ColumnDefinition>
+            </Grid.ColumnDefinitions>
+            <TextBlock FontSize="30"  Text=":כלל המפיקים שלנו " Grid.Row="0" Grid.Column="1" FontWeight="Bold" TextAlignment="Right" VerticalAlignment="Center" HorizontalAlignment="Right"/>
+            <!--<StackPanel  Grid.ColumnSpan="2"  FlowDirection="RightToLeft"  Orientation="Horizontal" Background="#FFDDDDDD" Margin="-2,0,0,0">
+
+                --><!--<Button x:Name="btnSet" Content="עדכן"  Width="70" Height="50" Margin="5" Background="#FFFA2712" Click="btnSet_Click"  ></Button>-->
+                <!--<Button x:Name="btndel" Content="מחק"  Width="70" Height="50" Margin="5" Background="#FFFA2712" ></Button>--><!--
+            </StackPanel>-->
+            <Button BorderBrush="#FFDDDDDD" ></Button>
+            <Button Grid.Column="0" BorderBrush="#FFDDDDDD" Click="Button_Click" >
+                <Image Source="/__צילום מסך (802).png" Stretch="Fill"  />
+            </Button>
+            <ListView    FlowDirection="RightToLeft" Grid.Row="1" x:Name="lvEventProducer" Background="#FFDDDDDD" Grid.RowSpan="2" Grid.ColumnSpan="2"  BorderBrush="#FFEA0975">
+                <ListView.View>
+                    <GridView>
+                        <GridViewColumn  Header="קוד לקוח " DisplayMemberBinding="{Binding People.Id}"></GridViewColumn>
+                        <GridViewColumn Header="שם פרטי " DisplayMemberBinding="{Binding People.FirstName}"></GridViewColumn>
+                        <GridViewColumn Header="שם משפחה" DisplayMemberBinding="{Binding People.LastName }"></GridViewColumn>
+                        <GridViewColumn Header="טלפון" DisplayMemberBinding="{Binding People.PhoneNumber}"></GridViewColumn>
+                        <GridViewColumn Header="מייל" DisplayMemberBinding="{Binding People.Email}"></GridViewColumn>
+                        <GridViewColumn  Header="קוד מפיק " DisplayMemberBinding="{Binding Id}"></GridViewColumn>
+                        <GridViewColumn Width="80" Header="אדם פרטי\חברה " DisplayMemberBinding="{Binding Type}"></GridViewColumn>
+                        <GridViewColumn Width="60"  Header="שם חברה" DisplayMemberBinding="{Binding ComanyName}"></GridViewColumn>
+
+                    </GridView>
+                </ListView.View>
+                <ListView.ContextMenu>
+                    <ContextMenu >
+                        <MenuItem Header="לצפיה באירוע של מפיק זה"  Click="btnSet_Click" ></MenuItem>
+                    </ContextMenu>
+                </ListView.ContextMenu>
+            </ListView>
+
+
+        </Grid>
+    </Grid>
+</Page>

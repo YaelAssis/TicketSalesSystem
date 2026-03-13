@@ -1,0 +1,65 @@
+﻿<Page x:Class="WpfApp1.pagecastomer"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+      xmlns:local="clr-namespace:WpfApp1"
+      mc:Ignorable="d" 
+      d:DesignHeight="450" d:DesignWidth="800"
+      Title="pagecastomer">
+
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="*"></RowDefinition>
+            <RowDefinition Height="*"></RowDefinition>
+            <RowDefinition Height="3*"></RowDefinition>
+        </Grid.RowDefinitions>
+        <StackPanel  Orientation="Horizontal" Background="#FFFFD822">
+            <Button x:Name="btnNew" Content="חדש"  Width="70" Height="50" Margin="5" Background="#FF24EFE1" Click="btnNew_Click" ></Button>
+            <Button x:Name="btnSet" Content="עדכן"  Width="70" Height="50" Margin="5" Background="#FF24EFE1" Click="btnSet_Click" ></Button>
+            <Button x:Name="btndel" Content="מחק"  Width="70" Height="50" Margin="5" Background="#FF24EFE1" Click="btndel_Click" ></Button>
+        </StackPanel>
+        <ListView Grid.Row="2" x:Name="lvEventProducer" Background="#FF50FF7B">
+            <ListView.View>
+                <GridView>
+                    <GridViewColumn  Header="קוד לקוח " DisplayMemberBinding="{Binding People.Id}"></GridViewColumn>
+                    <GridViewColumn Header="שם פרטי " DisplayMemberBinding="{Binding People.FirstName}"></GridViewColumn>
+                    <GridViewColumn Header="שם משפחה" DisplayMemberBinding="{Binding People.LastName }"></GridViewColumn>
+                    <GridViewColumn Header="טלפון" DisplayMemberBinding="{Binding People.PhoneNumber}"></GridViewColumn>
+                    <GridViewColumn Header="מייל" DisplayMemberBinding="{Binding People.Email}"></GridViewColumn>
+                    <GridViewColumn  Header="קוד מפיק " DisplayMemberBinding="{Binding Id}"></GridViewColumn>
+                    <GridViewColumn Header="סוג " DisplayMemberBinding="{Binding Type}"></GridViewColumn>
+                    <GridViewColumn Header="חברה" DisplayMemberBinding="{Binding ComanyName}"></GridViewColumn>
+                
+                </GridView>
+            </ListView.View>
+            <ListView.ContextMenu>
+                <ContextMenu >
+                    <MenuItem Header="עדכן" DisplayMemberPath="{Binding btnSet}"></MenuItem>
+                    <MenuItem Header="מחק" DisplayMemberPath="{Binding btndel}"></MenuItem>
+                </ContextMenu>
+            </ListView.ContextMenu>
+        </ListView>
+
+        <StackPanel Grid.Row="1" Orientation="Horizontal" Background="#FFFF286D">
+            <Button  Content="בצע סינון"  Width="50" Height="50" Margin="5" Background="#FF24EFE1" Click="Button_Click" ></Button>
+            <TextBox Name="txtid" Width="50" Height="50"></TextBox>
+            <TextBlock HorizontalAlignment="Center" Text="חיפוש לפי הא-ב"   Margin="8" Width="90" Height="50" Background="#FF24EFE1" />
+            <TextBox Name="txtname" Margin="8" Width="50" Height="50" TextChanged="txtname_TextChanged"></TextBox>
+            <Button Content="חיפוש לפי נקודות " Margin="8" Width="90" Height="50" Click="Button_Click_1" Background="#FF24EFE1" ></Button>
+            <TextBox Name="txtclub1" Width="50" Height="50" TextChanged="txtclub1_TextChanged"></TextBox>
+            <TextBox Name="txtclub2" Width="50" Height="50" TextChanged="txtclub2_TextChanged"></TextBox>
+            <Button Content="חיפוש לפי שנה " Margin="8" Width="90" Height="50" Click="Button_Click_2" Background="#FF24EFE1" ></Button>
+            <TextBox Name="txtdate" Width="50" Height="50" TextChanged="txtdate_TextChanged" ></TextBox>
+            <ComboBox Name="cumcities" DisplayMemberPath="CityName" Width="50"  Margin="8" Height="50" SelectionChanged="cumcities_SelectionChanged">
+                <ComboBox.Background>
+                    <LinearGradientBrush EndPoint="0,1">
+                        <GradientStop Color="#FFF0F0F0"/>
+                        <GradientStop Color="#FF24EFE1" Offset="1"/>
+                    </LinearGradientBrush>
+                </ComboBox.Background>
+            </ComboBox>
+        </StackPanel>
+
+    </Grid>
+</Page>

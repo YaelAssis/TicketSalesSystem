@@ -1,0 +1,63 @@
+﻿<Page x:Class="WpfApp1.PageEventDetailes"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+      xmlns:local="clr-namespace:WpfApp1"
+      mc:Ignorable="d" 
+      d:DesignHeight="450" d:DesignWidth="800"
+      Title="PageEventDetailes">
+
+    <Grid  Background="#FFDDDDDD">
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="2*"></ColumnDefinition>
+            <ColumnDefinition Width="3*"></ColumnDefinition>
+            <ColumnDefinition Width="3*"></ColumnDefinition>
+            <ColumnDefinition Width="*"></ColumnDefinition>
+        </Grid.ColumnDefinitions>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="3*"></RowDefinition>
+            <RowDefinition Height="2*"></RowDefinition>
+            <RowDefinition Height="2*"></RowDefinition>
+            <RowDefinition Height="2*"></RowDefinition>
+            <RowDefinition Height="2*"></RowDefinition>
+            <RowDefinition Height="2*"></RowDefinition>
+            <RowDefinition Height="2*"></RowDefinition>
+            <RowDefinition Height="2*"></RowDefinition>
+            <RowDefinition Height="2*"></RowDefinition>
+            <RowDefinition Height="2*"></RowDefinition>
+            <RowDefinition Height="2*"></RowDefinition>
+            <RowDefinition Height="*"></RowDefinition>
+        </Grid.RowDefinitions>
+        <TextBlock Grid.ColumnSpan="2" Grid.Column="1" Grid.Row="0" Width="300"  FontSize="30" FontFamily="Yu Gothic UI Semibold"><Run FlowDirection="RightToLeft"   Language="he-il" Text="פרטי האירוע שלי"/></TextBlock>
+
+        <TextBlock Margin="5" Grid.Column="2" Grid.Row="1" Text="{Binding EventName }" Foreground="Black"/>
+        <TextBlock x:Name="txtFirstName" Margin="5" Grid.Column="2" Grid.Row="2" Text="{Binding EventDate}"></TextBlock>
+        <TextBlock x:Name="txtLastName" Margin="5" Grid.Column="2" Grid.Row="3" Text="{Binding EventTime}"></TextBlock>
+        <TextBlock x:Name="txtPhoneNumber"  Margin="5" Grid.Column="2" Grid.Row="4" Text="{Binding EventDurtion}"></TextBlock>
+        <TextBlock x:Name="txtEmail" Margin="5" Grid.Column="2" Grid.Row="5" Text="{Binding TypeEvent}" ></TextBlock>
+        <TextBlock x:Name="txtType" Margin="5"  Grid.Column="2" Grid.Row="6" Grid.ColumnSpan="1" Text="{Binding TicketPrice}" />
+        <TextBlock x:Name="txtComanyName" Margin="5"  Grid.Column="2" Grid.Row="7" Grid.ColumnSpan="1" Text="{Binding Comments}"/>
+
+        <!--<Button Grid.Row="7"  Grid.Column="0" Grid.ColumnSpan="2" Width="200" Content="OK" Grid.RowSpan="3" Name="btnok"  Height="70" VerticalAlignment="Top"  Background="#FFEE0A66"  Margin="5" Click="btnok_Click_1"  ></Button>-->
+        <TextBlock HorizontalAlignment="Center"  Text="שם אירוע" FontSize="20" Margin="5" Grid.Column="3" Grid.Row="1"></TextBlock>
+        <TextBlock HorizontalAlignment="Center"  Text="תאריך" FontSize="20" Margin="5" Grid.Column="3" Grid.Row="2"></TextBlock>
+        <TextBlock HorizontalAlignment="Center"  Text=" שעה " FontSize="20" Margin="5" Grid.Column="3" Grid.Row="3"></TextBlock>
+        <TextBlock HorizontalAlignment="Center"  Text="משך אירוע" FontSize="20" Margin="5" Grid.Column="3" Grid.Row="4"></TextBlock>
+        <TextBlock HorizontalAlignment="Center"  Text="קטגוריה" FontSize="20" Margin="5" Grid.Column="3" Grid.Row="5"></TextBlock>
+        <TextBlock HorizontalAlignment="Center"  Text="מחיר כרטיס" FontSize="18" Margin="5" Grid.Column="3" Grid.Row="6"></TextBlock>
+        <TextBlock HorizontalAlignment="Center"  Text="הערות " FontSize="20" Margin="5" Grid.Column="3" Grid.Row="7"></TextBlock>
+
+
+        <Button BorderBrush="#FFDDDDDD" ></Button>
+        <Button Grid.RowSpan="2" Grid.Column="0" BorderBrush="#FFDDDDDD" Click="Button_Click" >
+            <Image Source="/__צילום מסך (802).png" Stretch="Fill"  />
+        </Button>
+        <Border CornerRadius="30" Grid.ColumnSpan="2" Grid.Row="2" Grid.RowSpan="7" BorderThickness="2" BorderBrush="#FFD61150">
+            <Image x:Name="imgPic" Grid.ColumnSpan="2" Grid.Row="0" Source="{Binding Pic}"  />
+        </Border>
+
+
+
+    </Grid>
+</Page>

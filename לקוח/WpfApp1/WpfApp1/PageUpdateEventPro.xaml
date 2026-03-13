@@ -1,0 +1,67 @@
+﻿<Page x:Class="WpfApp1.PageUpdateEventPro"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+      xmlns:local="clr-namespace:WpfApp1"
+      mc:Ignorable="d" 
+      d:DesignHeight="450" d:DesignWidth="800"
+      Title="PageUpdateEventPro">
+    <Grid  Background="#FFDDDDDD">
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="2*"></ColumnDefinition>
+            <ColumnDefinition Width="3*"></ColumnDefinition>
+            <ColumnDefinition Width="3*"></ColumnDefinition>
+            <ColumnDefinition Width="*"></ColumnDefinition>
+        </Grid.ColumnDefinitions>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="3*"></RowDefinition>
+            <RowDefinition Height="2*"></RowDefinition>
+            <RowDefinition Height="2*"></RowDefinition>
+            <RowDefinition Height="2*"></RowDefinition>
+            <RowDefinition Height="2*"></RowDefinition>
+            <RowDefinition Height="2*"></RowDefinition>
+            <RowDefinition Height="2*"></RowDefinition>
+            <RowDefinition Height="2*"></RowDefinition>
+            <RowDefinition Height="2*"></RowDefinition>
+            <RowDefinition Height="2*"></RowDefinition>
+            <RowDefinition Height="2*"></RowDefinition>
+            <RowDefinition Height="*"></RowDefinition>
+        </Grid.RowDefinitions>
+        <TextBlock Grid.ColumnSpan="2" Grid.Column="1" Grid.Row="0" Width="300"  FontSize="30" FontFamily="Yu Gothic UI Semibold"><Run FlowDirection="RightToLeft"   Language="he-il" Text="עידכון פרטי מפיק"/></TextBlock>
+
+        <!--<TextBlock  Margin="5" Grid.Column="2" Grid.Row="1" Text="{Binding People.Id}"></TextBlock>-->
+        <TextBox x:Name="txtFirstName" Margin="5" Grid.Column="2" Grid.Row="2" Text="{Binding People.FirstName}"></TextBox>
+        <TextBox x:Name="txtLastName" Margin="5" Grid.Column="2" Grid.Row="3" Text="{Binding People. LastName}"></TextBox>
+        <TextBox x:Name="txtPhoneNumber" MaxLength="10" Margin="5" Grid.Column="2" Grid.Row="4" Text="{Binding People.PhoneNumber}"></TextBox>
+        <TextBox x:Name="txtEmail" Margin="5" Grid.Column="2" Grid.Row="5" Text="{Binding People. Email}" TextChanged="txtEmail_TextChanged"></TextBox>
+        <TextBlock Grid.Column="1" Grid.Row="5" Text="@ הטקסט חייב לכלול את התו  " Foreground="Red" Visibility="Collapsed" x:Name="ErrorTextBlock" HorizontalAlignment="Right" VerticalAlignment="Center" />
+        <TextBox x:Name="txtType" Margin="5"  Grid.Column="2" Grid.Row="6" Grid.ColumnSpan="1" Text="{Binding Type}" />
+        <TextBox x:Name="txtComanyName" Margin="5"  Grid.Column="2" Grid.Row="7" Grid.ColumnSpan="1" Text="{Binding ComanyName}"/>
+
+        <!--<Button Grid.Row="7"  Grid.Column="0" Grid.ColumnSpan="2" Width="200" Content="OK" Grid.RowSpan="3" Name="btnok"  Height="70" VerticalAlignment="Top"  Background="#FFEE0A66"  Margin="5" Click="btnok_Click_1"  ></Button>-->
+        <!--<TextBlock HorizontalAlignment="Center"  Text="קוד" FontSize="20" Margin="5" Grid.Column="3" Grid.Row="1"></TextBlock>-->
+        <TextBlock HorizontalAlignment="Center"  Text="שם" FontSize="20" Margin="5" Grid.Column="3" Grid.Row="2"></TextBlock>
+        <TextBlock HorizontalAlignment="Center"  Text=" משפחה " FontSize="20" Margin="5" Grid.Column="3" Grid.Row="3"></TextBlock>
+        <TextBlock HorizontalAlignment="Center"  Text="טלפון" FontSize="20" Margin="5" Grid.Column="3" Grid.Row="4"></TextBlock>
+        <TextBlock HorizontalAlignment="Center"  Text="מייל" FontSize="20" Margin="5" Grid.Column="3" Grid.Row="5"></TextBlock>
+        <TextBlock HorizontalAlignment="Center"  Text="פרטי\חברה" FontSize="18" Margin="5" Grid.Column="3" Grid.Row="6"></TextBlock>
+        <TextBlock HorizontalAlignment="Center"  Text="שם חברה " FontSize="18" Margin="5" Grid.Column="3" Grid.Row="7"></TextBlock>
+
+
+        <Button BorderBrush="#FFDDDDDD" ></Button>
+        <Button Grid.RowSpan="2" Grid.Column="0" BorderBrush="#FFDDDDDD" Click="Button_Click" >
+            <Image Source="/__צילום מסך (802).png" Stretch="Fill"  />
+        </Button>
+
+        <Button x:Name="btnOk" Grid.Row="7"  Grid.Column="0" Grid.ColumnSpan="2" Width="200" Content="עדכנתי" Grid.RowSpan="3"   Height="70" VerticalAlignment="Top"  Background="#FFEE0A66"  Margin="5" Click="btnOk_Click"  >
+            <Button.Template>
+                <ControlTemplate TargetType="Button">
+                    <Border Background="{TemplateBinding Background}" BorderBrush="{TemplateBinding BorderBrush}" BorderThickness="{TemplateBinding BorderThickness}" CornerRadius="20">
+                        <ContentPresenter HorizontalAlignment="Center" VerticalAlignment="Center"/>
+                    </Border>
+                </ControlTemplate>
+            </Button.Template>
+        </Button>
+    </Grid>
+</Page>

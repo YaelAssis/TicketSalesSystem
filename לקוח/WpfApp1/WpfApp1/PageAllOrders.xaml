@@ -1,0 +1,61 @@
+﻿<Page x:Class="WpfApp1.PageAllOrders"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+      xmlns:local="clr-namespace:WpfApp1"
+      mc:Ignorable="d" 
+      d:DesignHeight="450" d:DesignWidth="800"
+      Title="PageAllOrders">
+
+    <Grid>
+        <Grid  Background="#FFDDDDDD">
+            <Grid.RowDefinitions>
+                <RowDefinition Height="*"></RowDefinition>
+                <RowDefinition Height="*"></RowDefinition>
+                <RowDefinition Height="9*"></RowDefinition>
+            </Grid.RowDefinitions>
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="*"></ColumnDefinition>
+                <ColumnDefinition Width="5*"></ColumnDefinition>
+            </Grid.ColumnDefinitions>
+            <Image Grid.Row="0"  Source="/__צילום מסך (802).png" Stretch="Fill" Grid.RowSpan="2" />
+
+            <!--<StackPanel  Orientation="Horizontal" Background="#FF226CFF">
+                <Button x:Name="btnNew" Content="חדש"  Width="70" Height="50" Margin="5" Background="#FF24EFE1" Click="btnNew_Click"  ></Button>
+                <Button x:Name="btnSet" Content="עדכן"  Width="70" Height="50" Margin="5" Background="#FF24EFE1" Click="btnSet_Click" ></Button>
+                <Button x:Name="btndel" Content="מחק"  Width="70" Height="50" Margin="5" Background="#FF24EFE1" Click="btndel_Click"  ></Button>
+            </StackPanel>-->
+            
+            <ListView Grid.ColumnSpan="2" Grid.Row="2" FlowDirection="RightToLeft" x:Name="lvoorder"    Background="#FFDDDDDD" Height="376" VerticalAlignment="Center" Margin="-2,0,0,0" >
+                <ListView.View>
+                    <GridView>
+                        <GridViewColumn  Header="קוד לקוח " DisplayMemberBinding="{Binding Id}"></GridViewColumn>
+                        <GridViewColumn Header="תאריך " DisplayMemberBinding="{Binding OrderDate}"></GridViewColumn>
+                        <GridViewColumn Header="סכום" DisplayMemberBinding="{Binding Summry}"></GridViewColumn>
+                        <GridViewColumn Header="אשראי" DisplayMemberBinding="{Binding Creditnumber}"></GridViewColumn>
+                        <GridViewColumn Header="תוקף" DisplayMemberBinding="{Binding Validity}"></GridViewColumn>
+                        <GridViewColumn Header="ספרות" DisplayMemberBinding="{Binding Digits}"></GridViewColumn>
+                        <GridViewColumn Header="מייל" DisplayMemberBinding="{Binding Email}"></GridViewColumn>
+                        <GridViewColumn Header="שם מזמין" DisplayMemberBinding="{Binding CustomerName}"></GridViewColumn>
+
+                    </GridView>
+                </ListView.View>
+                <ListView.ContextMenu>
+                    <ContextMenu >
+                        <MenuItem Header="עדכן" DisplayMemberPath="{Binding btnSet}"></MenuItem>
+                        <MenuItem Header="מחק" DisplayMemberPath="{Binding btndel}"></MenuItem>
+                    </ContextMenu>
+                </ListView.ContextMenu>
+            </ListView>
+            <StackPanel FlowDirection="RightToLeft" Orientation="Horizontal" Grid.ColumnSpan="2" Grid.Column="0" Grid.Row="1">
+                <TextBlock Text="  כל האירועים שלי" FontWeight="Bold" TextAlignment="Right" FlowDirection="LeftToRight" VerticalAlignment="Center"></TextBlock>
+                <ComboBox Name="CmbEvents"  Height="30" Width="60" SelectionChanged="ComboBox_SelectionChanged" ></ComboBox>
+                
+            </StackPanel>
+            <TextBlock Grid.Column="1" FontSize="30" HorizontalAlignment="Center"  VerticalAlignment="Center" Text=":כלל לקוחותינו" FontFamily="Yu Gothic UI Semibold"></TextBlock>
+
+
+        </Grid>
+    </Grid>
+</Page>

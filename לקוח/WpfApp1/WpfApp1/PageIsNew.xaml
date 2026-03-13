@@ -1,0 +1,48 @@
+﻿<Page x:Class="WpfApp1.PageIsNew"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+      xmlns:local="clr-namespace:WpfApp1"
+      mc:Ignorable="d" 
+      d:DesignHeight="450" d:DesignWidth="800"
+      Title="PageIsNew">
+
+    
+
+        <Grid Background="#FFDDDDDD">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="4*"></ColumnDefinition>
+                <ColumnDefinition Width="4*"></ColumnDefinition>
+                <ColumnDefinition Width="4*"></ColumnDefinition>
+                <ColumnDefinition Width="4*"></ColumnDefinition>
+            </Grid.ColumnDefinitions>
+            <Grid.RowDefinitions>
+                <RowDefinition Height="3*"></RowDefinition>
+                <RowDefinition Height="7*"></RowDefinition>
+                <RowDefinition Height="5*"></RowDefinition>
+            </Grid.RowDefinitions>
+        <Button x:Name="btnNew" FontSize="20" Grid.Column="2" Grid.Row="1" Content="מפיק חדש" Width="150" Height="150" Background="#FFEE0A66" BorderBrush="Black" BorderThickness="2" FontFamily="Yu Gothic UI Semibold" Click="btnNew_Click" >
+            <Button.Template>
+                <ControlTemplate TargetType="Button">
+                    <Border Background="{TemplateBinding Background}" BorderBrush="{TemplateBinding BorderBrush}" BorderThickness="{TemplateBinding BorderThickness}" CornerRadius="80">
+                        <ContentPresenter HorizontalAlignment="Center" VerticalAlignment="Center"/>
+                    </Border>
+                </ControlTemplate>
+            </Button.Template>
+        </Button>
+        <Button x:Name="btnSghinIn" Grid.Column="1" Grid.Row="1" FontSize="20" Content="מפיק קיים" Width="150" Height="150" Background="#FFEE0A66" BorderBrush="Black" BorderThickness="2" FontFamily="Yu Gothic UI Semibold" Click="btnSghinIn_Click" >
+            <Button.Template>
+                <ControlTemplate TargetType="Button">
+                    <Border Background="{TemplateBinding Background}" BorderBrush="{TemplateBinding BorderBrush}" BorderThickness="{TemplateBinding BorderThickness}" CornerRadius="80">
+                        <ContentPresenter HorizontalAlignment="Center" VerticalAlignment="Center"/>
+                    </Border>
+                </ControlTemplate>
+            </Button.Template>
+        </Button>
+        <Button BorderBrush="#FFDDDDDD" ></Button>
+        <Button Grid.Column="0" BorderBrush="#FFDDDDDD" Click="Button_Click" >
+            <Image Source="/__צילום מסך (802).png" Stretch="Fill"  />
+        </Button>
+    </Grid>
+</Page>

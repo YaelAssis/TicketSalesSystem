@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xs:schema xmlns:tns="http://schemas.datacontract.org/2004/07/Model" elementFormDefault="qualified" targetNamespace="http://schemas.datacontract.org/2004/07/Model" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:complexType name="People">
+    <xs:complexContent mixed="false">
+      <xs:extension base="tns:BaseEntity">
+        <xs:sequence>
+          <xs:element minOccurs="0" name="Email" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="FirstName" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="LastName" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="PhoneNumber" nillable="true" type="xs:string" />
+        </xs:sequence>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+  <xs:element name="People" nillable="true" type="tns:People" />
+  <xs:complexType name="BaseEntity">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="Id" type="xs:int" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="BaseEntity" nillable="true" type="tns:BaseEntity" />
+  <xs:complexType name="ArrayOfEvent">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="Event" nillable="true" type="tns:Event" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfEvent" nillable="true" type="tns:ArrayOfEvent" />
+  <xs:complexType name="Event">
+    <xs:complexContent mixed="false">
+      <xs:extension base="tns:BaseEntity">
+        <xs:sequence>
+          <xs:element minOccurs="0" name="Comments" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="DayOrNight" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="EventDate" type="xs:dateTime" />
+          <xs:element minOccurs="0" name="EventDurtion" type="xs:int" />
+          <xs:element minOccurs="0" name="EventName" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="EventTime" type="xs:int" />
+          <xs:element minOccurs="0" name="Pic" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="ProducerCode" nillable="true" type="tns:EventProducer" />
+          <xs:element minOccurs="0" name="TicketPrice" type="xs:double" />
+          <xs:element minOccurs="0" name="TypeEvent" nillable="true" type="xs:string" />
+        </xs:sequence>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+  <xs:element name="Event" nillable="true" type="tns:Event" />
+  <xs:complexType name="EventProducer">
+    <xs:complexContent mixed="false">
+      <xs:extension base="tns:BaseEntity">
+        <xs:sequence>
+          <xs:element minOccurs="0" name="ComanyName" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="People" nillable="true" type="tns:People" />
+          <xs:element minOccurs="0" name="Type" nillable="true" type="xs:string" />
+        </xs:sequence>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+  <xs:element name="EventProducer" nillable="true" type="tns:EventProducer" />
+  <xs:complexType name="ArrayOfEventProducer">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="EventProducer" nillable="true" type="tns:EventProducer" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfEventProducer" nillable="true" type="tns:ArrayOfEventProducer" />
+  <xs:complexType name="ArrayOfTicket">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="Ticket" nillable="true" type="tns:Ticket" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfTicket" nillable="true" type="tns:ArrayOfTicket" />
+  <xs:complexType name="Ticket">
+    <xs:complexContent mixed="false">
+      <xs:extension base="tns:BaseEntity">
+        <xs:sequence>
+          <xs:element minOccurs="0" name="ColNum" type="xs:int" />
+          <xs:element minOccurs="0" name="EventCode" nillable="true" type="tns:Event" />
+          <xs:element minOccurs="0" name="OrderCode" nillable="true" type="tns:Oorder" />
+          <xs:element minOccurs="0" name="RowNum" type="xs:int" />
+          <xs:element minOccurs="0" name="SeatNumber" type="xs:int" />
+        </xs:sequence>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+  <xs:element name="Ticket" nillable="true" type="tns:Ticket" />
+  <xs:complexType name="Oorder">
+    <xs:complexContent mixed="false">
+      <xs:extension base="tns:BaseEntity">
+        <xs:sequence>
+          <xs:element minOccurs="0" name="Creditnumber" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="CustomerName" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="Digits" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="Email" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="OrderDate" type="xs:dateTime" />
+          <xs:element minOccurs="0" name="Summry" type="xs:double" />
+          <xs:element minOccurs="0" name="Validity" type="xs:dateTime" />
+        </xs:sequence>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+  <xs:element name="Oorder" nillable="true" type="tns:Oorder" />
+  <xs:complexType name="ArrayOfOorder">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="Oorder" nillable="true" type="tns:Oorder" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfOorder" nillable="true" type="tns:ArrayOfOorder" />
+  <xs:complexType name="ArrayOfSiteManager">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="SiteManager" nillable="true" type="tns:SiteManager" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfSiteManager" nillable="true" type="tns:ArrayOfSiteManager" />
+  <xs:complexType name="SiteManager">
+    <xs:complexContent mixed="false">
+      <xs:extension base="tns:People">
+        <xs:sequence>
+          <xs:element minOccurs="0" name="IsManager" type="xs:boolean" />
+        </xs:sequence>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+  <xs:element name="SiteManager" nillable="true" type="tns:SiteManager" />
+</xs:schema>

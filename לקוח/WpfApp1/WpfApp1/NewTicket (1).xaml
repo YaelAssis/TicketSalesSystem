@@ -1,0 +1,47 @@
+﻿<Page x:Class="WpfApp1.NewTicket"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+      xmlns:local="clr-namespace:WpfApp1"
+      mc:Ignorable="d" 
+      d:DesignHeight="450" d:DesignWidth="800"
+      Title="NewTicket">
+
+    <Grid Margin="0,42,53,22" Background="#FFEC379A">
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="*"></ColumnDefinition>
+            <ColumnDefinition Width="3*"></ColumnDefinition>
+            <ColumnDefinition Width="3*"></ColumnDefinition>
+            <ColumnDefinition Width="*"></ColumnDefinition>
+        </Grid.ColumnDefinitions>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="2*"></RowDefinition>
+            <RowDefinition Height="2*"></RowDefinition>
+            <RowDefinition Height="2*"></RowDefinition>
+            <RowDefinition Height="2*"></RowDefinition>
+            <RowDefinition Height="2*"></RowDefinition>
+            <RowDefinition Height="2*"></RowDefinition>
+            <RowDefinition Height="2*"></RowDefinition>
+            <RowDefinition Height="2*"></RowDefinition>
+            <RowDefinition Height="*"></RowDefinition>
+        </Grid.RowDefinitions>
+        <TextBlock  Margin="5" Grid.Column="2" Grid.Row="0" Text="{Binding Id}"></TextBlock>
+        <TextBox x:Name="txtFirstName" Margin="5" Grid.Column="2" Grid.Row="1" Text="{Binding SeatNumber}"></TextBox>
+        <TextBox x:Name="txtLastName" Margin="5" Grid.Column="2" Grid.Row="2" Text="{Binding ColNum}"></TextBox>
+        <TextBox x:Name="txtAdress" Margin="5" Grid.Column="2" Grid.Row="3" Text="{Binding RowNum}"></TextBox>
+        <!--<ComboBox x:Name="cmbCity" Margin="5" DisplayMemberPath="CityName" Grid.Column="2" Grid.Row="4" SelectedItem="{Binding city}"></ComboBox>-->
+        <TextBox x:Name="dateB" Margin="5"  Grid.Column="2" Grid.Row="4" Grid.ColumnSpan="1" Text="{Binding OrderCode}"/>
+        <TextBox x:Name="dater" Margin="5"  Grid.Column="2" Grid.Row="5" Grid.ColumnSpan="1" Text="{Binding EventCode}"/>
+        <Button Grid.Row="3"  Grid.Column="1" Content="OK" Margin="25,0,25,0" Name="btnok"  Height="70" VerticalAlignment="Bottom"  Background="#FF07F4F9" Click="btnok_Click_1"  ></Button>
+        <TextBlock HorizontalAlignment="Center"  Text="מס מושב" FontSize="20" Margin="5" Grid.Column="3" Grid.Row="1"></TextBlock>
+        <TextBlock HorizontalAlignment="Center"  Text="עמודה" FontSize="20" Margin="5" Grid.Column="3" Grid.Row="2"></TextBlock>
+        <TextBlock HorizontalAlignment="Center"  Text="שורה" FontSize="20" Margin="5" Grid.Column="3" Grid.Row="3"></TextBlock>
+        <TextBlock HorizontalAlignment="Center"  Text="קוד הזמנה" FontSize="20" Margin="5" Grid.Column="3" Grid.Row="4"></TextBlock>
+        <TextBlock HorizontalAlignment="Center"  Text="קוד אירוע" FontSize="18" Margin="5" Grid.Column="3" Grid.Row="5"></TextBlock>
+        <TextBlock HorizontalAlignment="Center"  Text="קוד כרטיס" FontSize="18" Margin="5" Grid.Column="3" Grid.Row="0"></TextBlock>
+
+
+
+    </Grid>
+</Page>

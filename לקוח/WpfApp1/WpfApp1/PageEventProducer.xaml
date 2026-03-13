@@ -1,0 +1,57 @@
+﻿<Page x:Class="WpfApp1.PageEventProducer"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+       xmlns:CornerRadius="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+
+      xmlns:local="clr-namespace:WpfApp1"
+      mc:Ignorable="d" 
+      d:DesignHeight="450" d:DesignWidth="800"
+      Title="PageEventProducer">
+
+    <Grid>
+        <Grid Background="#FFDDDDDD">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="*"></ColumnDefinition>
+                <ColumnDefinition Width="6*"></ColumnDefinition>
+                <ColumnDefinition Width="*"></ColumnDefinition>
+
+            </Grid.ColumnDefinitions>
+            <Grid.RowDefinitions>
+                <RowDefinition Height="*"></RowDefinition>
+                <RowDefinition Height="7*"></RowDefinition>
+
+            </Grid.RowDefinitions>
+
+            <Menu  Grid.Column="2" Grid.RowSpan="2" Background="#FFDDDDDD" >
+                <!--<MenuItem Name="menu1"   Header="רשימת לקוחות" Width="90" Height="50" Margin="5" HorizontalAlignment="Center" Background="#FFEA0975" Click="menu1_Click"   ></MenuItem>-->
+                <MenuItem Name="menu2" Header="האירוע שלי" Width="90"  Height="50" Margin="5" HorizontalAlignment="Center" Background="#FFEA0975" Click="menu2_Click" ></MenuItem>
+                <MenuItem Name="menu3" Header="עדכון פרטי מפיק" Width="90"  Height="50" Margin="5" HorizontalAlignment="Center"  Background="#FFEA0975" Click="menu3_Click" ></MenuItem>
+                <!--<MenuItem Name="menu4" Header="מצב מכירות" Width="90"  Height="50" Margin="5" HorizontalAlignment="Center"  Background="#FFEA0975" Click="menu4_Click"  ></MenuItem>-->
+                <!--<MenuItem Name="menu4" Header="עדכון פרטי אירוע" Width="90"  Height="50" Margin="5" HorizontalAlignment="Center" Background="#FFEA0975" ></MenuItem>-->
+
+            </Menu>
+            <Button BorderBrush="#FFDDDDDD" ></Button>
+            <Button Grid.Column="0" BorderBrush="#FFDDDDDD" Click="Button_Click" >
+                <Image Source="/__צילום מסך (802).png" Stretch="Fill"  />
+            </Button>
+            <StackPanel Orientation="Horizontal" Grid.Column="1" Margin="0,56,0,294" Grid.RowSpan="2" Width="600" Height="100">
+                <TextBlock FlowDirection="RightToLeft" Height="40" Width="300" FontSize="30" Text="{Binding People.FirstName}" HorizontalAlignment="Right"></TextBlock>
+                <TextBlock Height="40" Width="300" FontSize="30" Text="ברוכים הבאים ל"></TextBlock>
+            </StackPanel>
+            <Button x:Name="btnFinish"  Grid.Row="2" Content="בחזרה לעמוד הבית" Width="100" Height="45" Background="#FFD61150" BorderBrush="Black" BorderThickness="2" FontFamily="Yu Gothic UI Semibold" HorizontalAlignment="Center" FontWeight="Bold" VerticalAlignment="Bottom" Click="btnFinish_Click"  >
+                <Button.Template>
+                    <ControlTemplate TargetType="Button">
+                        <Border Background="{TemplateBinding Background}" BorderBrush="{TemplateBinding BorderBrush}" BorderThickness="{TemplateBinding BorderThickness}" CornerRadius="20">
+                            <ContentPresenter HorizontalAlignment="Center" VerticalAlignment="Center"/>
+                        </Border>
+                    </ControlTemplate>
+                </Button.Template>
+            </Button>
+            <MediaElement Height="23" Name="MediaPlayer"  Grid.Column="1" Grid.Row="1" Source="f:\טיקטק כולל לקוח\לקוח\wpfapp1\wpfapp1\ezgif.com-video-to-mp4-converter.mp4
+
+" VerticalAlignment="Bottom" HorizontalAlignment="Center" LoadedBehavior="Play" UnloadedBehavior="Manual" MediaEnded="MediaElement_MediaEnded"  ></MediaElement>
+        </Grid>
+    </Grid>
+</Page>

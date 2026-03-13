@@ -1,0 +1,22 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace Model
+{
+    public class TicketList : List<Ticket>
+    {
+        public TicketList()
+        {
+        }
+        public TicketList(IEnumerable<Ticket> list) : base(list)
+        {
+        }
+        public TicketList(IEnumerable<BaseEntity> list) : base(list.Cast<Ticket>().ToList())
+        {
+        }
+
+    }
+}

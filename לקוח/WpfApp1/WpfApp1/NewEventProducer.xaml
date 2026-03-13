@@ -1,0 +1,101 @@
+﻿<Window x:Class="WpfApp1.NewEventProducer"
+                 xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+             xmlns:CornerRadius="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+
+             xmlns:local="clr-namespace:WpfApp1"
+             mc:Ignorable="d" 
+             d:DesignHeight="400" Width="323">
+    <Grid Background="#FFDDDDDD">
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="*"></ColumnDefinition>
+            <ColumnDefinition Width="4*"></ColumnDefinition>
+            <ColumnDefinition Width="2*"></ColumnDefinition>
+        </Grid.ColumnDefinitions>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="2*"></RowDefinition>
+            <RowDefinition Height="7*"></RowDefinition>
+            <RowDefinition Height="*"></RowDefinition>
+        </Grid.RowDefinitions>
+        <StackPanel x:Name="stk1" Grid.Row="1" Grid.Column="1" >
+            <StackPanel x:Name="stkPeople" >
+            <TextBox x:Name="txtFirstName" FlowDirection="RightToLeft"  Width="170" Height="30" BorderBrush="Gray" BorderThickness="1" Margin="5" Text="{Binding People.FirstName}" TextChanged="txtFirstName_TextChanged" >
+                <TextBox.Resources>
+                    <Style TargetType="Border">
+                        <Setter Property="CornerRadius" Value="15"/>
+                    </Style>
+                </TextBox.Resources>
+            </TextBox>
+
+                <TextBox x:Name="txtLastName" FlowDirection="RightToLeft" Width="170" Height="30" BorderBrush="Gray" BorderThickness="1" Margin="5" Text="{Binding People.LastName}" TextChanged="txtLastName_TextChanged" >
+                <TextBox.Resources>
+                    <Style TargetType="Border">
+                        <Setter Property="CornerRadius" Value="15"/>
+                    </Style>
+                </TextBox.Resources>
+            </TextBox>
+
+                <TextBox x:Name="txtEmail" FlowDirection="RightToLeft" Width="170" Height="30" BorderBrush="Gray" BorderThickness="1" Margin="5" Text="{Binding People.Email}" TextChanged="txtEmail_TextChanged" >
+                <TextBox.Resources>
+                    <Style TargetType="Border">
+                        <Setter Property="CornerRadius" Value="15"/>
+                    </Style>
+                </TextBox.Resources>
+            </TextBox>
+            <TextBlock Text="@ הטקסט חייב לכלול את התו  " Foreground="Red" Visibility="Collapsed" x:Name="ErrorTextBlock" />
+            <TextBox x:Name="txtPhonNumber" FlowDirection="LeftToRight"  MaxLength="10" Width="170" Height="30" BorderBrush="Gray" BorderThickness="1" Margin="5" Text="{Binding People.PhoneNumber}" TextChanged="txtPhonNumber_TextChanged" >
+                <TextBox.Resources>
+                    <Style TargetType="Border">
+                        <Setter Property="CornerRadius" Value="15"/>
+                    </Style>
+                </TextBox.Resources>
+            </TextBox>
+                <TextBlock Text="מספר הטלפון שגוי  " Foreground="Red" Visibility="Collapsed" x:Name="ErrorText" />
+
+            </StackPanel>
+            <StackPanel x:Name="stkEP">
+            <StackPanel Orientation="Horizontal">
+                <RadioButton x:Name="rdprati" FlowDirection="RightToLeft"  Content="אדם פרטי" Margin="5" Checked="rdprati_Checked"  ></RadioButton>
+                <RadioButton x:Name="rdcompany" FlowDirection="RightToLeft"  Content="עסק או ארגון" Margin="5" Checked="rdcompany_Checked" ></RadioButton>
+            </StackPanel>
+            <TextBox Visibility="Collapsed" FlowDirection="RightToLeft" x:Name="txtCompanyName" Width="170" Height="30" BorderBrush="Gray" BorderThickness="1" Margin="5" Text="{Binding ComanyName}">
+                <TextBox.Resources>
+                    <Style TargetType="Border">
+                        <Setter Property="CornerRadius" Value="15"/>
+                    </Style>
+                </TextBox.Resources>
+            </TextBox>
+            </StackPanel>
+            <!--<CornerRadius:Button x:Name="btnOk" FontFamily="Yu Gothic UI Semibold"  Width="105" Height="30" Margin="5"  Content="יאללה רוצים להפיק"  Background="#FFEA0975"/>-->
+            <Button x:Name="btnOk" Content="בואו נמשיך להפיק" Width="117" Height="40" Background="#FFEE0A66" BorderBrush="Black" BorderThickness="2" FontFamily="Yu Gothic UI Semibold" Click="btnOk_Click">
+                <Button.Template>
+                    <ControlTemplate TargetType="Button">
+                        <Border Background="{TemplateBinding Background}" BorderBrush="{TemplateBinding BorderBrush}" BorderThickness="{TemplateBinding BorderThickness}" CornerRadius="20">
+                            <ContentPresenter HorizontalAlignment="Center" VerticalAlignment="Center"/>
+                        </Border>
+                    </ControlTemplate>
+                </Button.Template>
+            </Button>
+        </StackPanel>
+        <StackPanel Grid.Column="2" Grid.Row="1">
+            <TextBlock Text=" שם פרטי" Width="80" Height="30" FontSize="15" FlowDirection="RightToLeft" HorizontalAlignment="Right"  Margin="5"  FontFamily="Yu Gothic UI Semibold" />
+            <TextBlock Text=" שם משפחה" Width="80" Height="30" FontSize="15" FlowDirection="RightToLeft" HorizontalAlignment="Right"  Margin="5"  FontFamily="Yu Gothic UI Semibold"/>
+            <TextBlock Text="  דוא''ל" Width="80" Height="30" FontSize="15" FlowDirection="RightToLeft" HorizontalAlignment="Right"  Margin="5"  FontFamily="Yu Gothic UI Semibold"/>
+            <TextBlock Text=" נייד "  Width="80" Height="30" FontSize="15" FlowDirection="RightToLeft" HorizontalAlignment="Right"  Margin="5"  FontFamily="Yu Gothic UI Semibold"/>
+            <TextBlock Text="  "  Width="80" Height="20" FontSize="15" FlowDirection="RightToLeft" HorizontalAlignment="Right"  Margin="5"  FontFamily="Yu Gothic UI Semibold"/>
+            <TextBlock Visibility="Collapsed"  x:Name="txt"   Text=" שם חברה "  Width="80" Height="30" FontSize="15" FlowDirection="RightToLeft" HorizontalAlignment="Right"  Margin="5"  FontFamily="Yu Gothic UI Semibold"/>
+        </StackPanel>
+        <CornerRadius:Image Width="200" Height="90" Margin="16,-10,61,0" Source="/__צילום מסך (802).png" Stretch="Fill" CornerRadius:Grid.ColumnSpan="2" CornerRadius:Grid.Column="1"/>
+        <!--<Button x:Name="btnev" Grid.Column="2" Grid.Row="2"  Content="?מפיק קיים" Width="80" Height="20" Background="#FFDDDDDD" BorderBrush="#FFEE0A66" BorderThickness="2" FontFamily="Yu Gothic UI Semibold" Click="btnev_Click" >
+            <Button.Template>
+                <ControlTemplate TargetType="Button">
+                    <Border Background="{TemplateBinding Background}" BorderBrush="{TemplateBinding BorderBrush}" BorderThickness="{TemplateBinding BorderThickness}" CornerRadius="20">
+                        <ContentPresenter HorizontalAlignment="Center" VerticalAlignment="Center"/>
+                    </Border>
+                </ControlTemplate>
+            </Button.Template>
+        </Button>-->
+    </Grid>
+</Window>
